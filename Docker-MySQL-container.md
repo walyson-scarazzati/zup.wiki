@@ -27,7 +27,7 @@ Note: This stores the data inside the container - when you delete the container,
 ## Access the MySQL Shell
 Use the docker exec command to access the MySQL shell inside the running container. Replace mysql8BD  with the actual name of your MySQL container if it's different:
 
-    docker exec -it mysql-db mysql -u root -p
+    docker exec -it mysql8BD mysql -u root -p
 
 ## Enter the root password (rootpassword) when prompted:
   ```Enter password:```
