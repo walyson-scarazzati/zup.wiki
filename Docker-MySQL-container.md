@@ -12,7 +12,7 @@ Start container:
 
 Stop container:
 
-    docker start mysql8BD 
+    docker stop mysql8BD 
 
 Connection Info:
 
