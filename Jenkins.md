@@ -6,7 +6,7 @@ Jenkins is a popular open source automation server widely used for continuous in
 
 In this repository the jenkins docker image will be used [jenkins/jenkins:lts-jdk17](https://hub.docker.com/r/jenkins/jenkins/)
 
-## Pré-requisitos
+## Prerequisites
 
 1. Make sure you have Docker installed on your machine. You can download and install Docker from the official website: [https://docs.docker.com/get-docker/](https://docs.docker.com/get-docker/).
 
